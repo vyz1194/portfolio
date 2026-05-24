@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaishnav Sudhakar — Data & Platform Engineer</title>
+<meta name="description" content="Principal Software Engineer with 9+ years building enterprise-scale data platforms, orchestrating cloud migrations, and engineering high-performance analytics pipelines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,300;1,8..60,400&family=Geist:wght@300;400;500&family=Geist+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #fafaf8;
+  --bg-alt: #f3f2ee;
+  --bg-card: #ffffff;
+  --text: #1a1a1a;
+  --text-secondary: #555;
+  --text-tertiary: #888;
+  --accent: #2a5a3c;
+  --accent-light: #3a7a52;
+  --accent-muted: rgba(42, 90, 60, 0.08);
+  --accent-border: rgba(42, 90, 60, 0.15);
+  --border: #e2e0db;
+  --border-light: #edece8;
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --sans: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --mono: 'Geist Mono', 'SF Mono', 'Consolas', monospace;
+  --max-w: 980px;
+  --transition: 0.25s ease;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 15px;
+}
+
+::selection { background: var(--accent); color: #fff; }
+a { color: inherit; }
+
+/* ─── Nav ─── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(250,250,248,0.88);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-light);
+}
+.nav-inner {
+  max-width: var(--max-w); margin: 0 auto; padding: 0 2rem;
+  height: 56px; display: flex; align-items: center; justify-content: space-between;
+}
+.nav-name {
+  font-family: var(--serif); font-size: 1.05rem; font-weight: 500;
+  text-decoration: none; letter-spacing: -0.01em; color: var(--text);
+}
+.nav-links { display: flex; gap: 1.75rem; list-style: none; }
+.nav-links a {
+  font-size: 0.8rem; font-weight: 400; color: var(--text-secondary);
+  text-decoration: none; letter-spacing: 0.02em; transition: color var(--transition);
+}
+.nav-links a:hover { color: var(--text); }
+.menu-toggle {
+  display: none; background: none; border: 1px solid var(--border);
+  border-radius: 4px; color: var(--text); font-size: 0.8rem;
+  padding: 0.35rem 0.7rem; cursor: pointer; font-family: var(--sans);
+}
+
+/* ─── Layout ─── */
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 2rem; }
+section { padding: 5rem 0; }
+
+/* ─── Hero ─── */
+.hero {
+  min-height: 92vh; display: flex; align-items: center;
+  padding-top: 56px; border-bottom: 1px solid var(--border);
+}
+.hero-inner { max-width: 680px; }
+.hero-eyebrow {
+  font-family: var(--mono); font-size: 0.72rem; color: var(--accent);
+  letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.5rem;
+}
+.hero h1 {
+  font-family: var(--serif); font-size: clamp(2.2rem,4.5vw,3.2rem);
+  font-weight: 400; line-height: 1.2; letter-spacing: -0.025em; margin-bottom: 1.5rem;
+}
+.hero h1 em { font-style: italic; font-weight: 300; }
+.hero-desc {
+  font-size: 1.05rem; color: var(--text-secondary); line-height: 1.8;
+  max-width: 560px; margin-bottom: 2.5rem;
+}
+.hero-meta { display: flex; gap: 2.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.hero-meta-item { display: flex; flex-direction: column; }
+.hero-meta-item .hm-value {
+  font-family: var(--serif); font-size: 1.6rem; font-weight: 400;
+  letter-spacing: -0.02em; line-height: 1.2;
+}
+.hero-meta-item .hm-label { font-size: 0.75rem; color: var(--text-tertiary); margin-top: 0.2rem; }
+.hero-links { display: flex; gap: 0.75rem; margin-top: 2rem; }
+.btn {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.65rem 1.4rem; border-radius: 5px; font-family: var(--sans);
+  font-size: 0.85rem; font-weight: 450; text-decoration: none;
+  transition: all var(--transition); cursor: pointer; border: none;
+}
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-light); }
+.btn-secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+.btn-secondary:hover { border-color: var(--text-secondary); }
+
+/* ─── Section Headers ─── */
+.section-header { margin-bottom: 3rem; max-width: 600px; }
+.section-eyebrow {
+  font-family: var(--mono); font-size: 0.7rem; color: var(--accent);
+  letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.75rem;
+}
+.section-title {
+  font-family: var(--serif); font-size: clamp(1.6rem,3vw,2.2rem);
+  font-weight: 400; letter-spacing: -0.02em; line-height: 1.25;
+}
+.section-title em { font-style: italic; font-weight: 300; }
+.section-subtitle {
+  font-size: 0.95rem; color: var(--text-secondary); margin-top: 0.75rem; line-height: 1.7;
+}
+
+/* ─── About ─── */
+#about { border-bottom: 1px solid var(--border); }
+.about-content {
+  display: grid; grid-template-columns: 5fr 3fr; gap: 4rem; align-items: start;
+}
+.about-prose p {
+  color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.25rem; line-height: 1.85;
+}
+.about-sidebar { display: flex; flex-direction: column; gap: 1.5rem; }
+.sidebar-block { padding-left: 1rem; border-left: 2px solid var(--border); }
+.sidebar-block-title {
+  font-size: 0.72rem; font-family: var(--mono); color: var(--text-tertiary);
+  text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.5rem;
+}
+.sidebar-block p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.65; }
+
+/* ─── Domain Spotlight ─── */
+#domains {
+  border-bottom: 1px solid var(--border); background: var(--bg-alt);
+}
+.domain-cards { display: flex; flex-direction: column; gap: 1.5rem; }
+
+.domain-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 8px; padding: 2.5rem; position: relative; overflow: hidden;
+}
+.domain-card.is-featured {
+  border-color: var(--accent-border);
+  box-shadow: 0 1px 0 0 var(--accent-border);
+}
+.domain-label {
+  font-family: var(--mono); font-size: 0.68rem; color: var(--accent);
+  letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.75rem;
+  display: inline-block; padding: 0.25rem 0.6rem;
+  background: var(--accent-muted); border: 1px solid var(--accent-border); border-radius: 3px;
+}
+.domain-title {
+  font-family: var(--serif); font-size: 1.5rem; font-weight: 400;
+  letter-spacing: -0.015em; margin-bottom: 0.2rem;
+}
+.domain-org {
+  color: var(--accent); font-size: 0.88rem; font-weight: 450; margin-bottom: 1.25rem;
+}
+.domain-grid {
+  display: grid; grid-template-columns: 1.5fr 1fr; gap: 3rem; margin-top: 0.5rem;
+}
+.domain-grid p {
+  color: var(--text-secondary); font-size: 0.9rem; line-height: 1.85; margin-bottom: 1rem;
+}
+.domain-aside h4 {
+  font-size: 0.72rem; font-family: var(--mono); color: var(--text-tertiary);
+  text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.75rem;
+}
+.tech-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.tech-list li {
+  font-size: 0.85rem; color: var(--text-secondary); padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border-light);
+  display: flex; align-items: baseline; gap: 0.6rem;
+}
+.tech-list li::before {
+  content: ''; width: 4px; height: 4px; border-radius: 50%;
+  background: var(--accent); flex-shrink: 0; margin-top: 0.4rem;
+}
+.tech-list li:last-child { border-bottom: none; }
+
+/* ─── Experience ─── */
+#experience { border-bottom: 1px solid var(--border); }
+.exp-list { display: flex; flex-direction: column; }
+.exp-item {
+  display: grid; grid-template-columns: 160px 1fr; gap: 2.5rem;
+  padding: 2rem 0; border-bottom: 1px solid var(--border-light); align-items: start;
+}
+.exp-item:last-child { border-bottom: none; }
+.exp-date {
+  font-family: var(--mono); font-size: 0.75rem; color: var(--text-tertiary);
+  padding-top: 0.2rem; line-height: 1.5;
+}
+.exp-role {
+  font-family: var(--serif); font-size: 1.2rem; font-weight: 400;
+  letter-spacing: -0.01em; margin-bottom: 0.15rem;
+}
+.exp-company { font-size: 0.88rem; color: var(--accent); font-weight: 450; margin-bottom: 0.75rem; }
+.exp-desc { color: var(--text-secondary); font-size: 0.88rem; line-height: 1.8; max-width: 600px; }
+.exp-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.75rem; }
+.tag {
+  font-family: var(--mono); font-size: 0.68rem; color: var(--text-tertiary);
+  background: var(--bg-alt); border: 1px solid var(--border-light);
+  border-radius: 3px; padding: 0.2rem 0.5rem;
+}
+
+/* ─── Skills ─── */
+#skills { border-bottom: 1px solid var(--border); }
+
+.skills-container { display: flex; flex-direction: column; gap: 2.5rem; }
+
+.skill-group {
+  opacity: 0; transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.skill-group.visible { opacity: 1; transform: translateY(0); }
+
+.skill-group-header {
+  display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem;
+  cursor: default;
+}
+
+.skill-group-line {
+  flex: 1; height: 1px;
+  background: linear-gradient(90deg, var(--border), transparent);
+}
+
+.skill-group-title {
+  font-family: var(--mono); font-size: 0.7rem; color: var(--text-tertiary);
+  text-transform: uppercase; letter-spacing: 0.08em; white-space: nowrap;
+}
+
+.skill-group-count {
+  font-family: var(--mono); font-size: 0.65rem; color: var(--text-tertiary);
+  background: var(--bg-alt); border: 1px solid var(--border-light);
+  border-radius: 10px; padding: 0.15rem 0.5rem; white-space: nowrap;
+}
+
+.skill-track {
+  display: flex; flex-wrap: wrap; gap: 0.5rem;
+}
+
+.skill-chip {
+  font-size: 0.84rem; color: var(--text-secondary);
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 5px; padding: 0.45rem 0.9rem;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+  cursor: default; position: relative;
+  opacity: 0; transform: translateY(8px);
+}
+
+.skill-chip.chip-visible {
+  opacity: 1; transform: translateY(0);
+}
+
+.skill-chip:hover {
+  border-color: var(--accent-border);
+  color: var(--accent);
+  background: var(--accent-muted);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(42, 90, 60, 0.08);
+}
+
+.skill-chip.chip-accent {
+  border-color: var(--accent-border);
+  background: var(--accent-muted);
+  color: var(--accent);
+  font-weight: 450;
+}
+
+/* ─── Selected Work ─── */
+#work { border-bottom: 1px solid var(--border); background: var(--bg-alt); }
+.work-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+.work-card {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px;
+  padding: 1.75rem; transition: all 0.3s ease; text-decoration: none;
+  color: inherit; display: block;
+}
+.work-card:hover {
+  border-color: var(--text-tertiary); transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.06);
+}
+.work-card-eyebrow {
+  font-family: var(--mono); font-size: 0.68rem; color: var(--text-tertiary);
+  text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.6rem;
+}
+.work-card h3 {
+  font-family: var(--serif); font-size: 1.15rem; font-weight: 400;
+  margin-bottom: 0.6rem; letter-spacing: -0.01em;
+}
+.work-card p {
+  font-size: 0.85rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 1rem;
+}
+
+/* ─── Awards ─── */
+#recognition { border-bottom: 1px solid var(--border); }
+
+.awards-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem;
+}
+
+.award-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 8px; padding: 1.75rem; position: relative; overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.award-card:hover {
+  border-color: var(--accent-border);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+.award-icon {
+  width: 40px; height: 40px; margin-bottom: 1rem;
+  display: flex; align-items: center; justify-content: center;
+  position: relative;
+}
+
+.award-icon svg {
+  width: 28px; height: 28px;
+  color: var(--accent);
+  opacity: 0.2;
+  transition: opacity 0.3s ease;
+}
+
+.award-card:hover .award-icon svg {
+  opacity: 0.4;
+}
+
+.award-year {
+  font-family: var(--mono); font-size: 0.68rem; color: var(--accent); margin-bottom: 0.4rem;
+}
+.award-name {
+  font-family: var(--serif); font-size: 1.05rem; margin-bottom: 0.25rem; line-height: 1.3;
+}
+.award-org { font-size: 0.78rem; color: var(--text-tertiary); }
+
+.award-card::after {
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0;
+  height: 2px; background: linear-gradient(90deg, var(--accent), transparent);
+  opacity: 0; transition: opacity 0.3s ease;
+}
+.award-card:hover::after { opacity: 0.4; }
+
+/* ─── Education ─── */
+#education { border-bottom: 1px solid var(--border); background: var(--bg-alt); }
+.edu-card {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px;
+  padding: 2.25rem; display: grid; grid-template-columns: auto 1fr;
+  gap: 2rem; align-items: center; transition: all 0.3s ease;
+}
+.edu-card:hover {
+  border-color: var(--accent-border); transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+.edu-logo {
+  width: 72px; height: 72px; border-radius: 10px; object-fit: cover;
+  border: 1px solid var(--border-light);
+}
+.edu-body { display: flex; flex-direction: column; gap: 0.15rem; }
+.edu-year {
+  font-family: var(--mono); font-size: 0.72rem; color: var(--accent);
+  letter-spacing: 0.04em; margin-bottom: 0.2rem;
+}
+.edu-degree {
+  font-family: var(--serif); font-size: 1.15rem; margin-bottom: 0.1rem;
+  letter-spacing: -0.01em;
+}
+.edu-school { font-size: 0.88rem; color: var(--text-secondary); }
+.edu-detail { font-size: 0.82rem; color: var(--text-tertiary); margin-top: 0.25rem; }
+.section-icon {
+  display: inline-block; vertical-align: middle; margin-right: 0.35rem;
+  position: relative; top: -1px;
+}
+.section-icon svg {
+  width: 20px; height: 20px; stroke: var(--accent); opacity: 0.5;
+}
+
+/* ─── Contact ─── */
+#contact { padding-bottom: 3rem; }
+.contact-layout {
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 4rem; align-items: start;
+}
+.contact-text h2 {
+  font-family: var(--serif); font-size: clamp(1.6rem,3vw,2.2rem);
+  font-weight: 400; letter-spacing: -0.02em; margin-bottom: 0.75rem;
+}
+.contact-text h2 em { font-style: italic; font-weight: 300; }
+.contact-text p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.8; }
+.contact-entries { display: flex; flex-direction: column; }
+.contact-entry {
+  display: grid; grid-template-columns: 80px 1fr; gap: 1rem;
+  padding: 0.85rem 0; border-bottom: 1px solid var(--border-light);
+  text-decoration: none; color: inherit; transition: all var(--transition); align-items: baseline;
+}
+.contact-entry:hover { color: var(--accent); }
+.contact-entry:last-child { border-bottom: none; }
+.ce-label {
+  font-family: var(--mono); font-size: 0.68rem; color: var(--text-tertiary);
+  text-transform: uppercase; letter-spacing: 0.04em;
+}
+.ce-value { font-size: 0.9rem; }
+
+/* ─── Footer ─── */
+footer { border-top: 1px solid var(--border); padding: 2rem 0; }
+.footer-inner {
+  display: flex; justify-content: space-between; align-items: baseline;
+  flex-wrap: wrap; gap: 1rem;
+}
+.footer-inner p { font-size: 0.78rem; color: var(--text-tertiary); }
+.footer-quote {
+  font-family: var(--serif); font-style: italic; font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* ─── Animations ─── */
+.reveal {
+  opacity: 0; transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ─── Responsive ─── */
+@media (max-width: 900px) {
+  .about-content { grid-template-columns: 1fr; gap: 2.5rem; }
+  .domain-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
+  .work-grid { grid-template-columns: 1fr; }
+  .awards-grid { grid-template-columns: 1fr 1fr; }
+  .contact-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+  .edu-card { grid-template-columns: auto 1fr; gap: 1.25rem; }
+  .edu-logo { width: 56px; height: 56px; }
+  .nav-links { display: none; }
+  .nav-links.open {
+    display: flex; flex-direction: column; position: absolute;
+    top: 100%; left: 0; right: 0;
+    background: rgba(250,250,248,0.96); backdrop-filter: blur(16px);
+    padding: 1.25rem 2rem 1.5rem; border-bottom: 1px solid var(--border); gap: 1rem;
+  }
+  .menu-toggle { display: block; }
+}
+@media (max-width: 600px) {
+  .container { padding: 0 1.25rem; }
+  section { padding: 3.5rem 0; }
+  .awards-grid { grid-template-columns: 1fr; }
+  .hero-meta { gap: 1.5rem; }
+  .domain-card { padding: 1.75rem; }
+  .nav-inner { padding: 0 1.25rem; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-name">Vaishnav Sudhakar</a>
+    <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">Menu</button>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#domains">Domains</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <p class="hero-eyebrow">Principal Software Engineer</p>
+      <h1>Building data platforms that turn <em>complexity into clarity</em></h1>
+      <p class="hero-desc">
+        9+ years architecting enterprise-scale data systems, leading cloud migrations, and engineering analytics pipelines across healthcare, financial services, logistics, and enterprise sales.
+      </p>
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <span class="hm-value">9+</span>
+          <span class="hm-label">Years in Data Engineering</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hm-value">5</span>
+          <span class="hm-label">Enterprise Organizations</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hm-value">4</span>
+          <span class="hm-label">Platform Migrations Led</span>
+        </div>
+      </div>
+      <div class="hero-links">
+        <a href="mailto:vyz1194@gmail.com" class="btn btn-primary">Get in touch</a>
+        <a href="https://www.linkedin.com/in/vaishnavsudhakar/" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+        <a href="https://github.com/vyz1194" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <div class="about-content">
+      <div class="about-prose">
+        <div class="section-header">
+          <p class="section-eyebrow">About</p>
+          <h2 class="section-title">From data lake foundations to <em>leading platform teams</em></h2>
+        </div>
+        <p>
+          My career in data engineering began in the R&D labs at Infosys, where I cut my teeth on Spark and Hadoop while helping an east-coast financial institution migrate to its first data lake. Those early years — building ETL pipelines in Spark-Scala, exploring NLP with a chatbot platform built on bidirectional LSTMs, and reverse-engineering data transformations at hackathons — gave me a strong foundation in both low-level data plumbing and the curiosity to push into unfamiliar territory.
+        </p>
+        <p>
+          At Clarivate Analytics, I moved into the healthcare domain, working on Healthbase — a platform for analyzing entity affiliations across the medical ecosystem. Leading the data ingestion and quality teams there taught me what it means to work with complex, multi-source data where entity disambiguation, relationship scoring, and provenance tracking are not nice-to-haves but critical requirements. It's where I first learned that understanding the shape and semantics of data is as important as the engineering that moves it.
+        </p>
+        <p>
+          Maersk brought scale. As a core engineer on their Maestro data platform, I led a full platform rebuild — migrating from Palantir to Azure, executing an ADLS Gen 1 to Gen 2 storage migration, and evaluating new analytics engines like Dremio (presenting the POV directly to the CTO). This was systems thinking at enterprise scale: managing PostgreSQL clusters, coordinating cross-team dependencies, and building documentation and automation into everything.
+        </p>
+        <p>
+          At Visa, I shifted into CRM and customer analytics, building pipelines that sourced from Microsoft Dynamics and feedback systems to power reporting for the Sales and Client Services teams. Most recently at Red Hat, I stepped into a principal engineering role leading two data product squads, architecting a migration from legacy Redshift/Python notebooks to a modern Snowflake + dbt + Astronomer stack, and establishing the engineering standards and operational structures that will carry these products forward.
+        </p>
+        <p>
+          The thread through all of it: I'm drawn to the intersection of domain expertise and data infrastructure — where understanding what the data means is inseparable from how you build the systems that process it.
+        </p>
+      </div>
+      <div class="about-sidebar">
+        <div class="sidebar-block">
+          <p class="sidebar-block-title">Current Focus</p>
+          <p>Leading data product squads at Red Hat. Post-migration operational structuring, dbt standards, and data quality frameworks.</p>
+        </div>
+        <div class="sidebar-block">
+          <p class="sidebar-block-title">Interests</p>
+          <p>Data platforms for scientific and research domains, AI-assisted development, engineering team automation, solution architecture.</p>
+        </div>
+        <div class="sidebar-block">
+          <p class="sidebar-block-title">Location</p>
+          <p>Bangalore, India. Equally at home in new cities and cultures — travel and immersion in unfamiliar environments is part of how I grow.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Domain Spotlight -->
+<section id="domains">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Domain Expertise</p>
+      <h2 class="section-title">Three domains, one <em>engineering philosophy</em></h2>
+      <p class="section-subtitle">Deep experience across industries where data quality, interoperability, and domain understanding are non-negotiable.</p>
+    </div>
+    <div class="domain-cards">
+
+      <!-- Healthcare -->
+      <div class="domain-card is-featured reveal">
+        <p class="domain-label">Healthcare Analytics</p>
+        <h3 class="domain-title">Healthbase — Healthcare Entity Affiliations</h3>
+        <p class="domain-org">Clarivate Analytics, 2020</p>
+        <div class="domain-grid">
+          <div>
+            <p>
+              Part of the product engineering team for Healthbase, a platform for analyzing affiliations across healthcare entities. The core challenge was ingesting data from diverse biomedical sources, resolving entity identities, and constructing relationship graphs that revealed hidden affiliations in the healthcare ecosystem.
+            </p>
+            <p>
+              I led the data ingestion and data quality teams, architecting pipelines that sourced from multiple healthcare databases, cleaned and normalized records, and fed them into a Neo4j graph database. We modeled entity relationships and scored affiliation strength using custom algorithms — work that demanded deep understanding of data semantics, provenance, and standardization.
+            </p>
+            <p>
+              A parallel initiative involved migrating the application from Digital Ocean to AWS, improving infrastructure reliability while enhancing the scoring mechanism. This experience maps directly to challenges of processing heterogeneous datasets for downstream model training — understanding data at its source, ensuring quality and interoperability, and building clean handoffs to consumers.
+            </p>
+          </div>
+          <div class="domain-aside">
+            <h4>Technologies</h4>
+            <ul class="tech-list">
+              <li>Neo4j — entity relationship modeling and graph analytics</li>
+              <li>PySpark — large-scale data processing and transformation</li>
+              <li>Python, Django — application backend and API layer</li>
+              <li>PostgreSQL, Snowflake — structured data storage</li>
+              <li>AWS — cloud infrastructure migration</li>
+              <li>Entity resolution and affiliation scoring</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Finance -->
+      <div class="domain-card reveal">
+        <p class="domain-label">Financial Services</p>
+        <h3 class="domain-title">Credit Card Data Migration & Data Lake Engineering</h3>
+        <p class="domain-org">Infosys / SunTrust Bank, 2016–2020</p>
+        <div class="domain-grid">
+          <div>
+            <p>
+              Sole developer on a pilot project re-engineering credit card transaction data pipelines for a major east-coast bank during its migration from FDR to TSYS payment processing systems. Worked directly with business analysts and warehousing architects to devise the data strategy for ingesting high-volume transaction data, translating legacy Ab Initio workflows into modern Spark-based pipelines.
+            </p>
+            <p>
+              Beyond the migration, I was part of the team that helped the bank stand up its data lake environment — building and validating ETL pipelines in Spark-Scala, writing infrastructure health-check scripts for HBase and Impala clusters, and ensuring data consistency across the transition. This work required navigating strict regulatory and audit requirements around financial data, building a deep appreciation for data lineage and traceability.
+            </p>
+          </div>
+          <div class="domain-aside">
+            <h4>Technologies</h4>
+            <ul class="tech-list">
+              <li>Spark-Scala — ETL pipeline development</li>
+              <li>Hive, HBase — data lake storage layers</li>
+              <li>Impala — MPP query engine</li>
+              <li>Python — infrastructure monitoring and scripting</li>
+              <li>Ab Initio — legacy pipeline reverse-engineering</li>
+              <li>Data lineage and regulatory compliance</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- CRM Analytics -->
+      <div class="domain-card reveal">
+        <p class="domain-label">CRM & Customer Analytics</p>
+        <h3 class="domain-title">Sales & Client Experience Analytics Platform</h3>
+        <p class="domain-org">Visa Inc, 2023–2025</p>
+        <div class="domain-grid">
+          <div>
+            <p>
+              Built and maintained data pipelines for Visa's Sales, Client Services and Experience team within the Payment Products department. These pipelines sourced data from customer relationship management systems — primarily Microsoft Dynamics — and integrated feedback signals from Google Analytics and Medallia Surveys, transforming them into clean, analytical datasets that powered decision-making through Power BI and Tableau.
+            </p>
+            <p>
+              The challenge was integrating heterogeneous data from systems with fundamentally different schemas and update cadences into a unified reporting layer. This required careful orchestration through Control-M, data reconciliation across CRM snapshots, and close collaboration with business stakeholders to ensure the transformed datasets faithfully represented the customer interactions they were meant to capture.
+            </p>
+          </div>
+          <div class="domain-aside">
+            <h4>Technologies</h4>
+            <ul class="tech-list">
+              <li>Microsoft Dynamics CRM — primary data source</li>
+              <li>PySpark, Hive — data processing and storage</li>
+              <li>Pentaho — ETL orchestration</li>
+              <li>Control-M — workflow scheduling</li>
+              <li>Power BI, Tableau — reporting layers</li>
+              <li>Data reconciliation and schema integration</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Career</p>
+      <h2 class="section-title">A decade of building <em>data platforms</em> at scale</h2>
+    </div>
+    <div class="exp-list">
+      <div class="exp-item reveal">
+        <div class="exp-date">2025 — Present</div>
+        <div>
+          <h3 class="exp-role">Principal Software Engineer</h3>
+          <p class="exp-company">Red Hat India — Dataverse Team</p>
+          <p class="exp-desc">Leading two data product squads building Discounting and Sales Performance Analytics. Architecting migration from legacy Redshift/Python pipelines to Snowflake + dbt + Astronomer. Establishing engineering standards, testing frameworks, and operational structures.</p>
+          <div class="exp-tags">
+            <span class="tag">Snowflake</span><span class="tag">dbt</span><span class="tag">Astronomer</span><span class="tag">Python</span><span class="tag">Team Leadership</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-date">2023 — 2025</div>
+        <div>
+          <h3 class="exp-role">Senior Data Engineer</h3>
+          <p class="exp-company">Visa Inc — Payment Products</p>
+          <p class="exp-desc">Built and maintained data pipelines for Sales, Client Services and Experience. Sourced from CRM systems and feedback platforms, transforming heterogeneous data into clean analytical datasets for reporting.</p>
+          <div class="exp-tags">
+            <span class="tag">PySpark</span><span class="tag">MS SQL</span><span class="tag">Hive</span><span class="tag">Control-M</span><span class="tag">CRM Integration</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-date">2021 — 2023</div>
+        <div>
+          <h3 class="exp-role">Senior Data Platform Engineer</h3>
+          <p class="exp-company">A.P. Moller — Maersk</p>
+          <p class="exp-desc">Core engineer on Maestro, Maersk's in-house data platform. Led the platform rebuild (Maestro 2.0), migrated from Palantir to Azure, executed ADLS Gen 1 to Gen 2 migration, evaluated Dremio (POV presented to CTO), and mentored junior engineers.</p>
+          <div class="exp-tags">
+            <span class="tag">Databricks</span><span class="tag">Azure Data Factory</span><span class="tag">ADLS</span><span class="tag">Dremio</span><span class="tag">Kubernetes</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-date">2020</div>
+        <div>
+          <h3 class="exp-role">Senior Software Engineer</h3>
+          <p class="exp-company">Clarivate Analytics — Healthcare</p>
+          <p class="exp-desc">Built data-powered applications for analyzing affiliations in the healthcare industry. Led data ingestion and quality teams, created dependency graphs in Neo4j, and migrated the platform from Digital Ocean to AWS.</p>
+          <div class="exp-tags">
+            <span class="tag">Neo4j</span><span class="tag">PySpark</span><span class="tag">Django</span><span class="tag">AWS</span><span class="tag">Healthcare Data</span>
+          </div>
+        </div>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-date">2016 — 2020</div>
+        <div>
+          <h3 class="exp-role">Technology Analyst</h3>
+          <p class="exp-company">Infosys Ltd — Data Engineering R&D</p>
+          <p class="exp-desc">R&D for the Data and Analytics unit while supporting a financial institution's data lake transition. Built Spark-Scala ETL pipelines, developed an NLP chatbot platform (Bidirectional LSTM), and led the FDR to TSYS credit card data migration.</p>
+          <div class="exp-tags">
+            <span class="tag">Spark-Scala</span><span class="tag">Hive</span><span class="tag">HBase</span><span class="tag">NLP / LSTM</span><span class="tag">Impala</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Toolkit</p>
+      <h2 class="section-title">Engineering stack</h2>
+    </div>
+    <div class="skills-container">
+
+      <div class="skill-group" data-delay="0">
+        <div class="skill-group-header">
+          <span class="skill-group-title">Data Processing & Pipelines</span>
+          <span class="skill-group-line"></span>
+          <span class="skill-group-count">9 tools</span>
+        </div>
+        <div class="skill-track">
+          <span class="skill-chip chip-accent">PySpark</span>
+          <span class="skill-chip">Spark-Scala</span>
+          <span class="skill-chip chip-accent">dbt</span>
+          <span class="skill-chip">Databricks</span>
+          <span class="skill-chip chip-accent">Airflow / Astronomer</span>
+          <span class="skill-chip chip-accent">Python</span>
+          <span class="skill-chip">Pandas</span>
+          <span class="skill-chip">NumPy</span>
+          <span class="skill-chip">Pentaho</span>
+        </div>
+      </div>
+
+      <div class="skill-group" data-delay="100">
+        <div class="skill-group-header">
+          <span class="skill-group-title">Data Stores & Analytics Engines</span>
+          <span class="skill-group-line"></span>
+          <span class="skill-group-count">9 systems</span>
+        </div>
+        <div class="skill-track">
+          <span class="skill-chip chip-accent">Snowflake</span>
+          <span class="skill-chip chip-accent">PostgreSQL</span>
+          <span class="skill-chip chip-accent">Neo4j</span>
+          <span class="skill-chip">Hive</span>
+          <span class="skill-chip">HBase</span>
+          <span class="skill-chip">HDFS / ADLS</span>
+          <span class="skill-chip">MongoDB</span>
+          <span class="skill-chip">Redshift</span>
+          <span class="skill-chip">Impala / Kusto QL</span>
+        </div>
+      </div>
+
+      <div class="skill-group" data-delay="200">
+        <div class="skill-group-header">
+          <span class="skill-group-title">Cloud & Infrastructure</span>
+          <span class="skill-group-line"></span>
+          <span class="skill-group-count">7 tools</span>
+        </div>
+        <div class="skill-track">
+          <span class="skill-chip chip-accent">AWS</span>
+          <span class="skill-chip chip-accent">Azure</span>
+          <span class="skill-chip">Docker</span>
+          <span class="skill-chip">Kubernetes</span>
+          <span class="skill-chip">Azure Data Factory</span>
+          <span class="skill-chip">GitHub Actions</span>
+          <span class="skill-chip">Helm Charts</span>
+        </div>
+      </div>
+
+      <div class="skill-group" data-delay="300">
+        <div class="skill-group-header">
+          <span class="skill-group-title">Data Quality & Governance</span>
+          <span class="skill-group-line"></span>
+          <span class="skill-group-count">6 practices</span>
+        </div>
+        <div class="skill-track">
+          <span class="skill-chip chip-accent">dbt Testing</span>
+          <span class="skill-chip chip-accent">Entity Resolution</span>
+          <span class="skill-chip">Data Profiling</span>
+          <span class="skill-chip">UAT Design</span>
+          <span class="skill-chip chip-accent">FAIR Principles</span>
+          <span class="skill-chip">Docs-as-Code</span>
+        </div>
+      </div>
+
+      <div class="skill-group" data-delay="400">
+        <div class="skill-group-header">
+          <span class="skill-group-title">Visualization & APIs</span>
+          <span class="skill-group-line"></span>
+          <span class="skill-group-count">5 tools</span>
+        </div>
+        <div class="skill-track">
+          <span class="skill-chip">Power BI</span>
+          <span class="skill-chip">Tableau</span>
+          <span class="skill-chip">QlikSense</span>
+          <span class="skill-chip">GraphQL</span>
+          <span class="skill-chip">REST APIs</span>
+        </div>
+      </div>
+
+      <div class="skill-group" data-delay="500">
+        <div class="skill-group-header">
+          <span class="skill-group-title">AI / ML</span>
+          <span class="skill-group-line"></span>
+          <span class="skill-group-count">5 areas</span>
+        </div>
+        <div class="skill-track">
+          <span class="skill-chip">LSTM / Deep Learning</span>
+          <span class="skill-chip">FastText / Gensim</span>
+          <span class="skill-chip">NLP Pipelines</span>
+          <span class="skill-chip">ML Pipeline Design</span>
+          <span class="skill-chip">AI-Assisted Development</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Selected Work -->
+<section id="work">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Selected Work</p>
+      <h2 class="section-title">Projects & <em>initiatives</em></h2>
+    </div>
+    <div class="work-grid">
+      <div class="work-card reveal">
+        <p class="work-card-eyebrow">Clarivate Analytics</p>
+        <h3>Healthcare Entity Graph Analytics</h3>
+        <p>Neo4j-powered graph system for modeling affiliations in the healthcare ecosystem. Entity resolution algorithms and affiliation scoring for ranking relationships across multi-source biomedical data.</p>
+        <div class="exp-tags"><span class="tag">Neo4j</span><span class="tag">PySpark</span><span class="tag">Entity Resolution</span><span class="tag">Healthcare</span></div>
+      </div>
+      <div class="work-card reveal">
+        <p class="work-card-eyebrow">Red Hat</p>
+        <h3>Redshift to Snowflake Platform Migration</h3>
+        <p>Full migration of discounting and sales analytics from legacy Redshift/Python notebooks to Snowflake + dbt + Astronomer. Established standards, testing frameworks, and incremental model optimization.</p>
+        <div class="exp-tags"><span class="tag">Snowflake</span><span class="tag">dbt</span><span class="tag">Astronomer</span></div>
+      </div>
+      <div class="work-card reveal">
+        <p class="work-card-eyebrow">Maersk</p>
+        <h3>Maestro 2.0 — Data Platform Rebuild</h3>
+        <p>Rebuilt Maersk's data platform end to end. Palantir to Azure migration, pipeline re-architecture, and ADLS Gen 1 to Gen 2 migration with comprehensive dependency documentation.</p>
+        <div class="exp-tags"><span class="tag">Databricks</span><span class="tag">Azure</span><span class="tag">ADLS</span></div>
+      </div>
+      <div class="work-card reveal">
+        <p class="work-card-eyebrow">Maersk</p>
+        <h3>Dremio Analytics Engine Evaluation</h3>
+        <p>Led the evaluation of Dremio for Maersk and Hamburg Süd. Assessed query performance, AKS deployment, and integration roadmaps. Presented POV directly to CTO.</p>
+        <div class="exp-tags"><span class="tag">Dremio</span><span class="tag">PyArrow</span><span class="tag">Kubernetes</span></div>
+      </div>
+      <div class="work-card reveal">
+        <p class="work-card-eyebrow">Infosys</p>
+        <h3>Infosys Digital Assistant</h3>
+        <p>NLP chatbot platform built on a bidirectional LSTM model with multi-system interaction capabilities. Led as offshore lead for client prototypes across multiple business domains.</p>
+        <div class="exp-tags"><span class="tag">LSTM</span><span class="tag">NLP</span><span class="tag">Python</span></div>
+      </div>
+      <div class="work-card reveal">
+        <p class="work-card-eyebrow">Infosys / SunTrust</p>
+        <h3>FDR to TSYS Data Source Migration</h3>
+        <p>Sole developer on a pilot ETL project re-engineering credit card transaction pipelines from Ab Initio to Spark. Worked directly with business and warehousing architects.</p>
+        <div class="exp-tags"><span class="tag">Spark-Scala</span><span class="tag">Hive</span><span class="tag">HBase</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Awards -->
+<section id="recognition">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Recognition</p>
+      <h2 class="section-title">Awards & <em>acknowledgments</em></h2>
+    </div>
+    <div class="awards-grid">
+      <div class="award-card reveal">
+        <div class="award-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <p class="award-year">2022 & 2023</p>
+        <p class="award-name">Star Award</p>
+        <p class="award-org">A.P. Moller — Maersk</p>
+      </div>
+      <div class="award-card reveal">
+        <div class="award-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+        </div>
+        <p class="award-year">2020</p>
+        <p class="award-name">One DRG Award</p>
+        <p class="award-org">Clarivate (DRG)</p>
+      </div>
+      <div class="award-card reveal">
+        <div class="award-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5C7 4 7 7 7 7"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5C17 4 17 7 17 7"/><path d="M4 22h16"/><path d="M10 22V8a2 2 0 0 0-2-2H6v6a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V6h-2a2 2 0 0 0-2 2v14"/></svg>
+        </div>
+        <p class="award-year">2019</p>
+        <p class="award-name">Passion to Win</p>
+        <p class="award-org">SunTrust Bank</p>
+      </div>
+      <div class="award-card reveal">
+        <div class="award-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <p class="award-year">2019</p>
+        <p class="award-name">Client Services Maestro</p>
+        <p class="award-org">SunTrust Bank</p>
+      </div>
+      <div class="award-card reveal">
+        <div class="award-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="14" width="6" height="8" rx="0.5"/><rect x="9" y="8" width="6" height="14" rx="0.5"/><rect x="16" y="11" width="6" height="11" rx="0.5"/><path d="M5 14v-1.5a1.5 1.5 0 0 1 3 0"/><path d="M12 8V6l-1.5-2h3L12 6"/><path d="M19 11v-1.5a1.5 1.5 0 0 1 3 0"/></svg>
+        </div>
+        <p class="award-year">2019</p>
+        <p class="award-name">DNA Solutions Champion</p>
+        <p class="award-org">Infosys</p>
+      </div>
+      <div class="award-card reveal">
+        <div class="award-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <p class="award-year">2018</p>
+        <p class="award-name">DNA Best Debutante</p>
+        <p class="award-org">Infosys</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Education</p>
+      <h2 class="section-title"><span class="section-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="15" y2="7"/><line x1="9" y1="11" x2="13" y2="11"/></svg></span>Academic background</h2>
+    </div>
+    <div class="edu-card reveal">
+      <img src="assets/images/amrita.png" alt="Amrita Vishwa Vidyapeetham" class="edu-logo">
+      <div class="edu-body">
+        <p class="edu-year">2012 — 2016</p>
+        <p class="edu-degree">B.Tech in Computer Science</p>
+        <p class="edu-school">Amrita Vishwa Vidyapeetham, Amritapuri</p>
+        <p class="edu-detail">GPA 7.68 / 10 — First Class. President, Association of Computer Science Students.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-layout">
+      <div class="contact-text">
+        <h2>Let's build something <em>meaningful</em></h2>
+        <p>
+          I'm interested in opportunities where scalable data infrastructure meets complex, domain-specific challenges — particularly in research-intensive and scientific contexts. If you're building systems that power discovery, I'd welcome the conversation.
+        </p>
+      </div>
+      <div class="contact-entries">
+        <a href="mailto:vyz1194@gmail.com" class="contact-entry">
+          <span class="ce-label">Email</span>
+          <span class="ce-value">vyz1194@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/vaishnavsudhakar/" target="_blank" rel="noopener" class="contact-entry">
+          <span class="ce-label">LinkedIn</span>
+          <span class="ce-value">linkedin.com/in/vaishnavsudhakar</span>
+        </a>
+        <a href="https://github.com/vyz1194" target="_blank" rel="noopener" class="contact-entry">
+          <span class="ce-label">GitHub</span>
+          <span class="ce-value">github.com/vyz1194</span>
+        </a>
+        <a href="tel:+918281421339" class="contact-entry">
+          <span class="ce-label">Phone</span>
+          <span class="ce-value">+91 828 142 1339</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <p class="footer-quote">"If opportunity doesn't knock, build a door."</p>
+      <p>Vaishnav Sudhakar — Bangalore, India — 2026</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── Scroll reveals ──
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// ── Skill groups: staggered chip reveal ──
+const skillObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      const chips = entry.target.querySelectorAll('.skill-chip');
+      chips.forEach((chip, i) => {
+        setTimeout(() => {
+          chip.classList.add('chip-visible');
+        }, i * 40);
+      });
+    }
+  });
+}, { threshold: 0.15, rootMargin: '0px 0px -30px 0px' });
+
+document.querySelectorAll('.skill-group').forEach(group => {
+  skillObserver.observe(group);
+});
+
+// ── Mobile nav ──
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.querySelector('.nav-links').classList.remove('open');
+  });
+});
+</script>
+</body>
+</html>
